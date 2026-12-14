@@ -20,12 +20,12 @@ plt.show()
 
 ### Results (US):
 
-![Visualization for Top skills in US](images\Likelihood_of_skills(US).png)
+![Visualization for Top skills in US](images/Likelihood_of_skills(US).png)
 
 
 ### Results (India):
 
-![Visualization for Top skills in India](images\Likelihood_of_skills(IN).png)
+![Visualization for Top skills in India](images/Likelihood_of_skills(IN).png)
 
 ### Insights
 
